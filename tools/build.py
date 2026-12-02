@@ -15,8 +15,8 @@ M = 48  # outer margin
 # --------------------------------------------------------------------------- data
 
 STATS = [
-    ("91", "FLAGS · CSCTF 2026", "solved in a single event"),
-    ("82", "PUBLIC WRITE-UPS", "every one flag-verified"),
+    ("76th", "CSCTF 2026 RANK", "40+ solves in 48 hours"),
+    ("82", "PUBLIC WRITE-UPS", "solve paths, flag-checked"),
     ("16+", "PICOCTF FLAGS", "6 step-by-step write-ups"),
     ("45", "CREDENTIALS", "archive: devlahrani.me"),
     ("#2", "HACKTOVATE '26", "1st runner-up, 24h build"),

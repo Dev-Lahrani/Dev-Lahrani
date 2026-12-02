@@ -5,13 +5,13 @@
 <a href="https://devlahrani.me"><img src="assets/btn-portfolio.svg" width="23.5%" alt="Portfolio: devlahrani.me"/></a>
 <a href="https://devlahrani.me/Dev%20Lahrani%20Resume.pdf"><img src="assets/btn-resume.svg" width="23.5%" alt="Résumé (PDF)"/></a>
 <a href="https://www.linkedin.com/in/devlahrani"><img src="assets/btn-linkedin.svg" width="23.5%" alt="LinkedIn: in/devlahrani"/></a>
-<a href="mailto:devlahrani10@gmail.com"><img src="assets/btn-email.svg" width="23.5%" alt="Email: devlahrani10@gmail.com"/></a>
+<a href="mailto:lahranidev@gmail.com"><img src="assets/btn-email.svg" width="23.5%" alt="Email: lahranidev@gmail.com"/></a>
 
 </div>
 
 <img src="assets/s01.svg" width="100%" alt="§01 Field record"/>
 
-<img src="assets/stats.svg" width="100%" alt="91 flags at CSCTF 2026 · 82 public write-ups · 16+ picoCTF flags · 45 credentials · 1st runner-up at HACKtoVATE 2026 · CGPA 8.71"/>
+<img src="assets/stats.svg" width="100%" alt="Ranked 76th at CSCTF 2026 · 82 public write-ups · 16+ picoCTF flags · 45 credentials · 1st runner-up at HACKtoVATE 2026 · CGPA 8.71"/>
 
 > Third-year Computer Engineering student at **VIT Pune**. I break things to learn how they fail, then build the version that doesn't: a collaborative editor that refuses edits without a cryptographic quorum, chat that leaves nothing behind, and detectors that explain their verdicts. I'm looking for a **security internship for summer 2027**.
 
@@ -30,7 +30,7 @@
 
 <a href="https://devlahrani.me/writeups/csctf/"><img src="assets/ctf.svg" width="100%" alt="CSCTF 2026: 82 write-ups by category, with signature solves"/></a>
 
-- **CSCTF 2026 · Operation Dawn.** 91 flags in one event. [82 write-ups](https://devlahrani.me/writeups/csctf/) explain the solve path for each, and every one is backed by a verified flag.
+- **CSCTF 2026 · Operation Dawn.** Ranked 76th overall, with 40+ challenges solved during the 48-hour event. [82 write-ups](https://devlahrani.me/writeups/csctf/) explain the solve path for each challenge, and every one is backed by a verified flag.
 - **picoCTF.** 16+ flags covering reversing, encoding, SMB enumeration, git-based impersonation and command injection, with [step-by-step write-ups](https://devlahrani.me/writeups/).
 - **Open-source vulnerability research.** I audit self-hosted software and report findings through GitHub private vulnerability reporting. Details stay private until the maintainers ship a fix.
 
