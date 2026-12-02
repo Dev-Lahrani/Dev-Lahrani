@@ -8,8 +8,8 @@
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-in%2Fdevlahrani-0A2036?style=flat-square&logo=linkedin&logoColor=66A9D6)](https://www.linkedin.com/in/devlahrani)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-devlahrani.systems-0E2C47?style=flat-square&logo=safari&logoColor=FFB454)](https://devlahrani.systems)
-[![Resume](https://img.shields.io/badge/RESUME-PDF-8B1A1A?style=flat-square&labelColor=15314A)](https://devlahrani.systems/Dev%20Lahrani%20Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-devlahrani.me-0E2C47?style=flat-square&logo=safari&logoColor=FFB454)](https://devlahrani.me)
+[![Resume](https://img.shields.io/badge/RESUME-PDF-8B1A1A?style=flat-square&labelColor=15314A)](https://devlahrani.me/Dev%20Lahrani%20Resume.pdf)
 [![Email](https://img.shields.io/badge/EMAIL-devlahrani10-15314A?style=flat-square&logo=gmail&logoColor=FFB454)](mailto:devlahrani10@gmail.com)
 
 <sub><samp>SET OF 10 DRAWING SHEETS · REVISION 04 · PUNE, IN · DRAWN TO NO SCALE</samp></sub>
@@ -61,14 +61,14 @@ operating_principle: "Automation over repetition. Detection over reaction."
 
 | No. | Drawing | Specification | Stack | Source |
 |:---:|---|---|---|:---:|
-| 01 | **Threshold Crypto Editor** | Real-time collaborative editor where updates land only when a quorum cooperates — threshold signatures over WebSockets; no single client can forge a change | `TypeScript` `Node.js` `Crypto` | [↗ site](https://devlahrani.systems) |
-| 02 | **SeeTheScience** | AI science-learning platform: plain-English prompt → interactive physics/chemistry simulations. Built at HACKtoVATE 2026 | `JS` `LLM APIs` `Simulation` | [↗ site](https://devlahrani.systems) |
-| 03 | **Live Disaster Tracker** | Real-time disaster/weather/AQI monitoring with live map filters, trend analytics & a Three.js 3D globe | `React` `Vite` `Three.js` | [↗ site](https://devlahrani.systems) |
+| 01 | **Threshold Crypto Editor** | Real-time collaborative editor where updates land only when a quorum cooperates — threshold signatures over WebSockets; no single client can forge a change | `TypeScript` `Node.js` `Crypto` | [↗ site](https://devlahrani.me) |
+| 02 | **SeeTheScience** | AI science-learning platform: plain-English prompt → interactive physics/chemistry simulations. Built at HACKtoVATE 2026 | `JS` `LLM APIs` `Simulation` | [↗ site](https://devlahrani.me) |
+| 03 | **Live Disaster Tracker** | Real-time disaster/weather/AQI monitoring with live map filters, trend analytics & a Three.js 3D globe | `React` `Vite` `Three.js` | [↗ site](https://devlahrani.me) |
 | 04 | **Veli-Chat** | Two-party, E2E-encrypted, serverless terminal chat over Tor with zero persistence | `TypeScript` `Tor` | [↗ repo](https://github.com/Dev-Lahrani/Veli-Chat) |
 | 05 | **Polar Ops Digital Twin** | Digital-twin operations console | `TypeScript` | `private` |
 | 06 | **Magni** | Systems utility build | `Python` | `private` |
 
-<sub><samp>NOTE 04-A · drawings 01–03 live on the portfolio and 05–06 are private repositories — verify at devlahrani.systems</samp></sub>
+<sub><samp>NOTE 04-A · drawings 01–03 live on the portfolio and 05–06 are private repositories — verify at devlahrani.me</samp></sub>
 
 ### SHEET 05 — CAPABILITY SURVEY
 
@@ -119,7 +119,7 @@ operating_principle: "Automation over repetition. Detection over reaction."
 <div align="center">
 <img src="https://img.shields.io/badge/PLATFORM-picoCTF-15314A?style=flat-square&logo=hackthebox&logoColor=FFB454" alt="picoCTF"/>
 <img src="https://img.shields.io/badge/FLAGS_CAPTURED-16%2B-FFB454?style=flat-square&labelColor=15314A" alt="16+ flags"/>
-<img src="https://img.shields.io/badge/FULL_WRITEUPS-devlahrani.systems-0E2C47?style=flat-square&logo=safari&logoColor=66A9D6" alt="full writeups"/>
+<img src="https://img.shields.io/badge/FULL_WRITEUPS-devlahrani.me-0E2C47?style=flat-square&logo=safari&logoColor=66A9D6" alt="full writeups"/>
 </div>
 
 | # | Challenge | Method | Tags |
@@ -131,7 +131,7 @@ operating_principle: "Automation over repetition. Detection over reaction."
 | 05 | Command Injection | unsanitized metacharacters in ping → `; ls` → `; cat flag.txt` | `injection` `rce` |
 | 06 | BYTEMANCY-0 | ASCII 101 × 3 — `print('\x65\x65\x65')` over netcat | `python` `netcat` |
 
-<sub><samp>NOTE 07-A · flags are not reproduced here; full methodology & step-by-step write-ups live at devlahrani.systems</samp></sub>
+<sub><samp>NOTE 07-A · flags are not reproduced here; full methodology & step-by-step write-ups live at devlahrani.me</samp></sub>
 
 ### SHEET 08 — AWARDS & ROLES
 
@@ -159,8 +159,8 @@ operating_principle: "Automation over repetition. Detection over reaction."
 |:---:|---|
 | **EMAIL** | [`devlahrani10@gmail.com`](mailto:devlahrani10@gmail.com) |
 | **LINKEDIN** | [`in/devlahrani`](https://www.linkedin.com/in/devlahrani) |
-| **PORTFOLIO** | [`devlahrani.systems`](https://devlahrani.systems) |
-| **RESUME** | [`download PDF`](https://devlahrani.systems/Dev%20Lahrani%20Resume.pdf) |
+| **PORTFOLIO** | [`devlahrani.me`](https://devlahrani.me) |
+| **RESUME** | [`download PDF`](https://devlahrani.me/Dev%20Lahrani%20Resume.pdf) |
 
 <br/>
 

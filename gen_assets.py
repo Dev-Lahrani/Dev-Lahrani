@@ -167,7 +167,7 @@ def footer(t: dict) -> str:
     big_w = 360
     body += f'<text x="{x0 + 16}" y="{top + 34}" font-family="{MONO}" font-size="9" letter-spacing="2" fill="{t["ink3"]}">PROJECT</text>'
     body += f'<text x="{x0 + 16}" y="{top + 62}" font-family="{MONO}" font-size="19" font-weight="700" fill="{t["ink"]}">DEV LAHRANI</text>'
-    body += f'<text x="{x0 + 16}" y="{top + 80}" font-family="{MONO}" font-size="10" letter-spacing="1" fill="{t["ink2"]}">CYBERSECURITY &amp; SYSTEMS &#183; PUNE, IN &#183; devlahrani.systems</text>'
+    body += f'<text x="{x0 + 16}" y="{top + 80}" font-family="{MONO}" font-size="10" letter-spacing="1" fill="{t["ink2"]}">CYBERSECURITY &amp; SYSTEMS &#183; PUNE, IN &#183; devlahrani.me</text>'
     # four cells
     small = [("DRAWN BY", "DEV LAHRANI"), ("CHECKED BY", "SELF"), ("APPROVED BY", "D. LAHRANI"), ("DATE", "2026-11-04")]
     cx = x0 + big_w
