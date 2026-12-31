@@ -7,6 +7,9 @@
 <a href="https://www.linkedin.com/in/devlahrani"><img src="assets/btn-linkedin.svg" width="23.5%" alt="LinkedIn: in/devlahrani"/></a>
 <a href="mailto:lahranidev@gmail.com"><img src="assets/btn-email.svg" width="23.5%" alt="Email: lahranidev@gmail.com"/></a>
 
+<br/>
+<a href="https://hub.xerj.org/contributors/Dev-Lahrani"><img src="https://hub.xerj.org/contributors/Dev-Lahrani/badge.svg" alt="XERJ Corpus Hub contributor"/></a>
+
 </div>
 
 <img src="assets/s01.svg" width="100%" alt="§01 Field record"/>
@@ -37,6 +40,7 @@
 <img src="assets/s04.svg" width="100%" alt="§04 Research and recognition"/>
 
 - **Paper · ICDAM-2026.** *A Practical System Architecture for Multi-Party Authorization Using Threshold Signatures*, presented at the 7th International Conference on Data Analytics and Management (London Metropolitan University). [PDF](https://devlahrani.me/certs/recognition/icdam-2026-paper.pdf)
+- **XERJ Corpus Hub · Contributor.** [Thor](https://github.com/Dev-Lahrani/Thor) was selected for the public [XERJ Corpus Hub](https://hub.xerj.org/corpus/dev-lahrani--thor) as a worked reference that AI coding agents retrieve before writing their own version. [Contributor page](https://hub.xerj.org/contributors/Dev-Lahrani)
 - **HACKtoVATE · CodeFlix 2026, 1st runner-up.** *SeeTheScience* turns plain-English prompts into interactive physics and chemistry simulations, built in 24 hours.
 - **Credentials.** AWS Cloud Technology Consultant (9 courses) · Cyber Threat Intelligence & Incident Response · Cyber Incident Response · BreachLab Ghost Operator · [all 45 →](https://devlahrani.me/certs/)
 - **Roles.** Treasurer, Computer Student Association, VIT Pune · Content Lead, Speakers Club · Organizer, CodeVerse 2026
